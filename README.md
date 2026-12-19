@@ -1,12 +1,12 @@
 # Mohammad Julashokri
-### Senior Software Engineer | .NET | C# | Blazor | Distributed Systems
+### Senior Software Engineer | Distributed Systems
 
-Senior Software Engineer with 15 years of experience building enterprise-grade software, financial applications, and scalable backend systems.
+Senior Software Engineer with 18 years of experience building enterprise-grade software, financial applications, and scalable backend systems.
 
 My experience includes:
 
-- **Backend Engineering:** C#, .NET, ASP.NET Core, Web API, Entity Framework
-- **Frontend Engineering:** React, TypeScript, JavaScript
+- **Backend Engineering:** C#, .NET, JAVA, ASP.NET Core, Web API, Entity Framework
+- **Frontend Engineering:** React, Vue.JS, Angular.JS, TypeScript, JavaScript
 - **Architecture:** Microservices, Distributed Systems, Clean Architecture, Domain-Driven Design
 - **Databases:** SQL Server, Oracle, PostgreSQL
 - **Cloud & DevOps:** Azure, Docker, CI/CD
